@@ -31,7 +31,7 @@ export const upcoming_events = [
   {
     heading: "Weekly Hanuman Chalisa",
     subtitle: "Every Saturday",
-    date: ["Nov 7th"],
+    date: ["Nov 14th"],
     time: "6:30 PM",
     imageArray: [
       {
