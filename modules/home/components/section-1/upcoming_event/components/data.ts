@@ -205,7 +205,7 @@ export const upcoming_events = [
     time: "6:30 PM",
     imageArray: [
       {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1791878652/vvgc/images/2026/recurring/kartikamasa_somavara_ekadasavara.jpg",
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794542308/vvgc/images/2026/recurring/ekadasa_vara_rudrabhisheka.jpg",
         alt: "Kartika masa ekadasavara",
         id: 8
       },
@@ -234,7 +234,7 @@ export const upcoming_events = [
     time: "7:30PM",
     imageArray: [
       {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1791878909/vvgc/images/2026/recurring/sri_ayyappa_mandala_pooja.jpg",
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794542103/vvgc/images/2026/recurring/sri_ayyappa_mandala_pooja.jpg",
         alt: "ayappa mandala pooja",
         id: 9
       },
