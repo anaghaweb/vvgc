@@ -1,6 +1,146 @@
 export const upcoming_events = [
  
-     //Shirdi Sai Aarthi
+  //Skanda Sasti Vratha Nov 10th to 15th 
+   {
+    heading: "Sri Skandha Shashti Vratha",
+    subtitle: "",
+    date: ["Starts Nov 10th - 15th"],
+    time: "6:00PM",
+    imageArray: [
+      {
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1791879042/vvgc/images/2026/nov/sri_skanda_shasti_vratha.jpg",
+        alt: "skanda sasti vratha",
+        id: 10
+      },
+    ],
+    description: [`All Are Welcome To Participate With Family and Friends`,
+    ],
+    videoUrl: "", 
+    details: [],
+    sponsorLinks: [
+      // {
+      //   url: `https://paybee.io/@vvgc@32`,
+      //   name: "Contribute to this event"
+      // },
+      // { url: "https://bit.ly/vvgc-maharudram", name: "Register Here" },
+      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+    ],
+  },    
+    
+  //Kumara Bhojanam 15th nov
+  {
+    heading: "Kumara Bhojanam",
+    subtitle: "On auspicious occasion of Skanda Shasti",
+    date: ["15th Nov Nov 2026"],
+    time: "Starts @ 10:30 AM",
+    imageArray: [
+      {
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794543127/vvgc/images/2026/nov/kumara_bhojanam_261115.jpg",
+        alt: "kumara Bhojanam",
+        id: 114
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
+      //  { url: "https://paybee.io/@vvgc@39", name: "Contribute to this event" },
+      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+    ],
+  },
+  //kartika Masa Somavara Sri Rudrabhisheka
+  {
+    heading: "Sri Rudra Abhisheka ",
+    subtitle: "Kartika Masa Somavara Ekadasavara",
+    date: ["16th Nov 2026"],
+    time: "Starts @ 6:30 PM",
+    imageArray: [
+      {
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794542308/vvgc/images/2026/recurring/ekadasa_vara_rudrabhisheka.jpg",
+        alt: "Kartika Masa Somavara Ekadasavara",
+        id: 112
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
+       { url: "https://paybee.io/@vvgc@39", name: "Contribute to this event" },
+      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+    ],
+  },
+
+  //BHAGWATI JAGRAN 20th Nov
+  {
+    heading: "Bhagwati Jagran",
+    subtitle: "Followed by Priti Bhoj",
+    date: ["20th Nov 2026"],
+    time: "Starts @ 7:00 PM",
+    imageArray: [
+      {
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794041076/vvgc/images/2026/nov/bhagwati_jagran_1120.jpg",
+        alt: "Bhagwati Jagran",
+        id: 111
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+     {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
+    ],
+  },
+  
+    //guru nanak jayanthi 24th nov
+  {
+    heading: "Sri Guru Nanak Jayanti",
+    subtitle: "Celebrating Sri Guru Nanak Dev ji Birthday",
+    date: ["24th Nov Nov 2026"],
+    time: "Starts @ 5:30 PM",
+    imageArray: [
+      {
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794543028/vvgc/images/2026/nov/guru_nanak_jayanti_261124.jpg",
+        alt: "gurunanak jayanthi",
+        id: 119
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
+      //  { url: "https://paybee.io/@vvgc@39", name: "Contribute to this event" },
+      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+    ],
+  },
+  
+  //Shirdi Sai Aarthi
   {
     heading: "Shri Shirdi Sai Aarthi",
     subtitle: "Every thursday evening @ VVGC San Martin",
@@ -22,8 +162,10 @@ export const upcoming_events = [
         url: `https://paybee.io/@vvgc@32`,
         name: "Contribute to this event"
       },
-      // { url: "https://bit.ly/vvgc-maharudram", name: "Register Here" },
-      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
     ],
   },    
  
@@ -49,64 +191,13 @@ export const upcoming_events = [
         url: `https://paybee.io/@vvgc@014`,
         name: "Contribute to this event"
       },
-      // { url: "https://bit.ly/vvgc-maharudram", name: "Register Here" },
-      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
     ],
   }, 
-   //Deepawali Nov 7,8 & 9
-   {
-    heading: "Diwali Celebrations",
-    subtitle: "Three Day Celebration",
-    date: ["Nov 7th, 8th & 9th"],
-    time: "7:30PM",
-    imageArray: [
-      {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1792203691/vvgc/images/2026/nov/deepawali_nov789.jpg",
-        alt: "diwali celebrations",
-        id: 991
-      },
-    ],
-    description: [`All Are Welcome To Participate With Family and Friends`,
-    ],
-    videoUrl: "", 
-    details: [],
-    sponsorLinks: [
-      {
-        url: `https://paybee.io/@vvgc@32`,
-        name: "Contribute to this event"
-      },
-      // { url: "https://bit.ly/vvgc-maharudram", name: "Register Here" },
-      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
-    ],
-  }, 
- 
-       //Skanda Sasti Vratha Nov 10th to 15th 
-   {
-    heading: "Sri Skandha Shashti Vratha",
-    subtitle: "",
-    date: ["Starts Nov 10th - 15th"],
-    time: "6:00PM",
-    imageArray: [
-      {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1791879042/vvgc/images/2026/nov/sri_skanda_shasti_vratha.jpg",
-        alt: "skanda sasti vratha",
-        id: 10
-      },
-    ],
-    description: [`All Are Welcome To Participate With Family and Friends`,
-    ],
-    videoUrl: "", 
-    details: [],
-    sponsorLinks: [
-      // {
-      //   url: `https://paybee.io/@vvgc@32`,
-      //   name: "Contribute to this event"
-      // },
-      // { url: "https://bit.ly/vvgc-maharudram", name: "Register Here" },
-      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
-    ],
-  },  
-      //Every Monday kartika Masa Ekadasa Vara 
+        //Every Monday kartika Masa Ekadasa Vara 
   {
     heading: "kartika Masa Somavara Ekadasavara",
     subtitle: "Every Monday",
@@ -114,7 +205,7 @@ export const upcoming_events = [
     time: "6:30 PM",
     imageArray: [
       {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1791878652/vvgc/images/2026/recurring/kartikamasa_somavara_ekadasavara.jpg",
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794542308/vvgc/images/2026/recurring/ekadasa_vara_rudrabhisheka.jpg",
         alt: "Kartika masa ekadasavara",
         id: 8
       },
@@ -129,7 +220,10 @@ export const upcoming_events = [
         name: "Sponsor Annadanam"
       },
       { url: "https://paybee.io/@vvgc@039", name: "Sponsor this event" },
-      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
     ],
   },
       //Ayyappa Mandala Pooja starts 17th Nov
@@ -140,7 +234,7 @@ export const upcoming_events = [
     time: "7:30PM",
     imageArray: [
       {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1791878909/vvgc/images/2026/recurring/sri_ayyappa_mandala_pooja.jpg",
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794542103/vvgc/images/2026/recurring/sri_ayyappa_mandala_pooja.jpg",
         alt: "ayappa mandala pooja",
         id: 9
       },
@@ -154,8 +248,10 @@ export const upcoming_events = [
         url: `https://paybee.io/@vvgc@32`,
         name: "Contribute to this event"
       },
-      // { url: "https://bit.ly/vvgc-maharudram", name: "Register Here" },
-      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
     ],
   },     
 ];
