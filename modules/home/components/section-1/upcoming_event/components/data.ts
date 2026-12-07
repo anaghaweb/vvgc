@@ -1,45 +1,18 @@
 export const upcoming_events = [
   
-      //Weekly Hanuman Chalisa
-  {
-    heading: "Weekly Hanuman Chalisa",
-    subtitle: "Every Saturday",
-    date: ["Nov 28th"],
-    time: "6:30 PM",
-    imageArray: [
-      {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1790381574/vvgc/images/2026/recurring/weekly_hanuman_chalisa_sat.jpg",
-        alt: "weekly hanuman chalisa",
-        id: 8
-      },
-    ],
-    description: [`All Are Welcome To Participate With Family and Friends`,
-    ],
-    videoUrl: "", 
-    details: [],
-    sponsorLinks: [
-      {
-        url: `https://paybee.io/@vvgc@014`,
-        name: "Contribute to this event"
-      },
-      {
-        url: `https://paybee.io/@vvgc@4 `,
-        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
-      },
-    ],
-  }, 
+ 
 
     //Shirdi Sai Aarthi
   {
     heading: "Shri Shirdi Sai Aarthi",
     subtitle: "Every thursday evening @ VVGC San Martin",
-    date: ["Dec 3rd"],
+    date: ["Dec 10th"],
     time: "10 am, 1 pm, 6 pm, 8 pm",
     imageArray: [
       {
         url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1788932527/vvgc/images/2026/recurring/shirdisai_aarathi.jpg",
         alt: "Vitthal Wari Flyer",
-        id: 7
+        id: 1
       },
     ],
     description: [`All Are Welcome To Participate With Family and Friends`,
@@ -57,12 +30,39 @@ export const upcoming_events = [
       },
     ],
   }, 
-  
+       //Weekly Hanuman Chalisa
+  {
+    heading: "Weekly Hanuman Chalisa",
+    subtitle: "Every Saturday",
+    date: ["December 12th"],
+    time: "6:30 PM",
+    imageArray: [
+      {
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1790381574/vvgc/images/2026/recurring/weekly_hanuman_chalisa_sat.jpg",
+        alt: "weekly hanuman chalisa",
+        id: 2
+      },
+    ],
+    description: [`All Are Welcome To Participate With Family and Friends`,
+    ],
+    videoUrl: "", 
+    details: [],
+    sponsorLinks: [
+      {
+        url: `https://paybee.io/@vvgc@014`,
+        name: "Contribute to this event"
+      },
+      {
+        url: `https://paybee.io/@vvgc@4 `,
+        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+      },
+    ],
+  }, 
   //kartika Masa Somavara Sri Rudrabhisheka 16th nov
   {
     heading: "Sri Rudra Abhisheka ",
     subtitle: "Kartika Masa Somavara Ekadasavara",
-    date: ["30th Nov 2026"],
+    date: ["December 7th"],
     time: "Starts @ 6:30 PM",
     imageArray: [
       {
@@ -87,7 +87,7 @@ export const upcoming_events = [
     ],
   },
 
-   //Ayyappa Mandala Pooja starts 17th Nov
+     //Ayyappa Mandala Pooja starts 17th Nov
   {
     heading: "Ayyappa Mandala Pooja",
     subtitle: "Opening Day Special Pooja",
@@ -115,6 +115,34 @@ export const upcoming_events = [
       },
     ],
   }, 
+  //musical concert may 2027
+   {
+    heading: "Dr. Nityashree Mahadevan Concert",
+    subtitle: "VVGC Presents a music concert by Dr. Nityashree Mahadevan (renowned Indian Carnatic vocalist and playback singer)",
+    date: ["9th May 2027"],
+    time: "Starts @ 6:00 PM",
+    imageArray: [
+      {
+        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1796612493/vvgc/images/2027/may/mc_20270509.jpg",
+        alt: "Dr. Nityashree Mahadevan Concert",
+        id: 5
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+      {
+        url: `https://forms.gle/2xhGGrVwUL1XLy1q6`,
+        name: "Register for this event"
+      },
+      //  { url: "https://paybee.io/@vvgc@39", name: "Contribute to this event" },
+      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
+    ],
+  },
 
   //BHAGWATI JAGRAN 20th Nov
   // {
