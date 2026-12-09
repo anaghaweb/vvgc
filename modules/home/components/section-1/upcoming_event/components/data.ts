@@ -1,7 +1,82 @@
 export const upcoming_events = [
-  
- 
-
+   //CHANDI HOMAM 16TH DEC 2026
+  {
+    heading: "Chandi Homam",
+    subtitle: "Homam led by HH Sri Pranavaanandha Swamigal",
+    date: ["16th Dec 2026"],
+    time: "Starts @ 6:00 PM",
+    imageArray: [
+      {
+        url: "images/events/2026/dec/chandi_homam_20261216.webp",
+        alt: "chandi homam dec 2026",
+        id: 51
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+     {
+        url: `https://paybee.io/@vvgc@34 `,
+        name: "Sponsor this event"
+      },
+    ],
+  },
+   //NEW YEAR JAGRAN 2026
+  {
+    heading: "New Year Jagran",
+    subtitle: "",
+    date: ["31st Dec 2026"],
+    time: "Starts @ 8:00 PM",
+    imageArray: [
+      {
+        url: "images/events/2026/dec/newyear_jagran_20261231.webp",
+        alt: "Bhagwati Jagran",
+        id: 5
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+    //  {
+    //     url: `https://paybee.io/@vvgc@4 `,
+    //     name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
+    //   },
+    ],
+  },
+  // GITA JAYANTI
+  {
+    heading: "Gita Jayanti",
+    subtitle: "Song of God, from 5000 years ago",
+    date: ["19th Dec 2026"],
+    time: "From 2:00 PM - 4:00 PM",
+    imageArray: [
+      {
+        url: "images/events/2026/dec/gita_jayanti_20261219.webp",
+        alt: "Bhagwat Gita Jayanti performance event",
+        id: 54
+      },
+    ],
+    description: [
+    ],
+    videoUrl: "", 
+    details: [
+     
+    ],
+    sponsorLinks: [
+     {
+        url: `https://paybee.io/@vvgc@32`,
+        name: "Contribute to this event"
+      },
+    ],
+  },
     //Shirdi Sai Aarthi
   {
     heading: "Shri Shirdi Sai Aarthi",
@@ -11,7 +86,7 @@ export const upcoming_events = [
     imageArray: [
       {
         url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1788932527/vvgc/images/2026/recurring/shirdisai_aarathi.jpg",
-        alt: "Vitthal Wari Flyer",
+        alt: "shirdi sai arthi event details flyer",
         id: 1
       },
     ],
@@ -30,7 +105,7 @@ export const upcoming_events = [
       },
     ],
   }, 
-       //Weekly Hanuman Chalisa
+  //Weekly Hanuman Chalisa
   {
     heading: "Weekly Hanuman Chalisa",
     subtitle: "Every Saturday",
@@ -58,36 +133,7 @@ export const upcoming_events = [
       },
     ],
   }, 
-  //kartika Masa Somavara Sri Rudrabhisheka 16th nov
-  {
-    heading: "Sri Rudra Abhisheka ",
-    subtitle: "Kartika Masa Somavara Ekadasavara",
-    date: ["December 7th"],
-    time: "Starts @ 6:30 PM",
-    imageArray: [
-      {
-        url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1794542308/vvgc/images/2026/recurring/ekadasa_vara_rudrabhisheka.jpg",
-        alt: "Kartika Masa Somavara Ekadasavara",
-        id: 3
-      },
-    ],
-    description: [
-    ],
-    videoUrl: "", 
-    details: [
-     
-    ],
-    sponsorLinks: [
-      {
-        url: `https://paybee.io/@vvgc@4 `,
-        name: "Sponsor Annadhanam (Any Day). Suggest donation $40 +"
-      },
-       { url: "https://paybee.io/@vvgc@39", name: "Contribute to this event" },
-      // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
-    ],
-  },
-
-     //Ayyappa Mandala Pooja starts 17th Nov
+ //Ayyappa Mandala Pooja starts 17th Nov
   {
     heading: "Ayyappa Mandala Pooja",
     subtitle: "Opening Day Special Pooja",
@@ -115,6 +161,7 @@ export const upcoming_events = [
       },
     ],
   }, 
+  
   //musical concert may 2027
    {
     heading: "Dr. Nityashree Mahadevan Concert",
@@ -125,7 +172,7 @@ export const upcoming_events = [
       {
         url: "https://res.cloudinary.com/dixkqgqsi/image/upload/v1796612493/vvgc/images/2027/may/mc_20270509.jpg",
         alt: "Dr. Nityashree Mahadevan Concert",
-        id: 5
+        id: 6
       },
     ],
     description: [
@@ -143,8 +190,7 @@ export const upcoming_events = [
       // { url: "https://paybee.io/@vvgc@73", name: "Make a donation" },
     ],
   },
-
-  //BHAGWATI JAGRAN 20th Nov
+   //BHAGWATI JAGRAN 20th Nov
   // {
   //   heading: "Bhagwati Jagran",
   //   subtitle: "Followed by Priti Bhoj",

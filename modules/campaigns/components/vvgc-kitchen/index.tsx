@@ -15,7 +15,7 @@ const KitchenVVGC = () => {
           <p className="mt-12 mb-2 font-serif text-2xl md:text-3xl text-left text-cyan-950">
             Kitchen at VVGC San Martin
           </p>
-          <hr className="h-[2px] bg-gray-900 my-2" />
+          <hr className="h-0.5 bg-gray-900 my-2" />
           <div className="flex flex-col gap-4 font-roboto lg:text-xl text-left text-gray-900">
             <p>
               We are seeking loan to complete our Kitchen at VVGC temple.
@@ -38,7 +38,7 @@ const KitchenVVGC = () => {
           <External_Link url="https://paybee.io/@vvgc@7" text='Donate' />
 
           <Link href="/images/campaigns/kitchen.jpeg" target="_blank">
-            <div className="relative w-[100%] min-h-[300] h-[200px] md:h-[300px] lg:h-[500px] p-2">
+            <div className="relative w-full min-h-[300] h-50 md:h-75 lg:h-125 p-2">
               <Image
                 src="/images/campaigns/kitchen.jpeg"
                 alt="Event"
