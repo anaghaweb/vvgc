@@ -10,6 +10,7 @@ import PhaseTwoConstruction from "../components/phase-two";
 import LoanProgram from "../components/loan-program";
 import StockDonation from "../components/stock-donations";
 import GodhanamInDonation from "../components/godhanam";
+import DonationsSection from "@modules/home/components/section-2/donations";
 
 const DonationsPageView = () => {
 
@@ -21,8 +22,10 @@ const DonationsPageView = () => {
 
     <Fragment>
          {/* Divine Abode */}
-         <div className="md:max-w-screen-lg mx-auto">
+         <div className="md:max-w-5xl mx-auto">
          <DivineAbode imageUrl={divine_img} />
+         <Divider className="border-rose-200" />
+         <DonationsSection />
          <Divider className="border-rose-200" />
          <PaymentsContainer />
          <Divider className="border-rose-200" />

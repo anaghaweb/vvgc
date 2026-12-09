@@ -20,7 +20,7 @@ const HomePageView = ({data, homePageData}:{
         <SectionOne eventdata={data}/>
 
         {/* Special and Sponsored events */}
-        <SectionTwo data={homePageData} />   
+        <SectionTwo />   
 
           {/* Campaigns */}
           <SectionThree />

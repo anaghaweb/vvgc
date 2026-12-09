@@ -15,7 +15,9 @@ const SectionOne = ({ eventdata }: { eventdata: CalendarEvent[] }) => {
   const urlset = [
     `https://res.cloudinary.com/dixkqgqsi/image/upload/v1758251531/vvgc/images/2025/september/lalitha_abhishekam.jpg`,
     'https://res.cloudinary.com/dixkqgqsi/image/upload/v1751856122/vvgc/images/2025/July/07/hanuman_chalisa_chanting.jpg',
+    `https://res.cloudinary.com/dixkqgqsi/image/upload/v1790381574/vvgc/images/2026/recurring/weekly_hanuman_chalisa_sat.jpg`,
     `https://res.cloudinary.com/dixkqgqsi/image/upload/v1770527207/vvgc/images/2026/recurring/ekadasa_2026.jpg`,
+    `https://res.cloudinary.com/dixkqgqsi/image/upload/v1788932527/vvgc/images/2026/recurring/shirdisai_aarathi.jpg`,
     `https://res.cloudinary.com/dixkqgqsi/image/upload/v1770533776/vvgc/images/2026/recurring/hanuman_pooja.jpg`,
   ];
 

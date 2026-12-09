@@ -1,20 +1,15 @@
 import { Fragment } from "react";
-import MainEventCard from "@modules/events/components/mainEventsCard";
-import type { CalendarEvent } from "types/global";
-import LocalLinkWithBgColor from "@modules/common/components/LocalLinkWithBgColor";
+import DonationsSection from "./donations";
 
-const SectionTwo = ({ data }: {
-  data: CalendarEvent[]
-}) => {
-  
-  
+const SectionTwo = () => {
+    
   return (
     <Fragment>
-      {/* TODO
-        CREATE A SECTION TO DISPLAY CAMPAIGNS        
-      */}
+     <DonationsSection />
     </Fragment>
   );
 };
 
 export default SectionTwo;
+
+
